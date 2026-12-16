@@ -1,0 +1,10 @@
+{
+  "description": "Explore vehicle options and submit rental enquiries with LIPRI SAFARIS, Nairobi’s trusted car hire service, using simple booking forms, phone or WhatsApp.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
